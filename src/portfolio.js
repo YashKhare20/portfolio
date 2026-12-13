@@ -19,7 +19,7 @@ const greeting = {
   username: "Yash Khare",
   title: "Hey, I'm Yash",
   subTitle: emoji(
-    "A Data Engineer & ML Practitioner building scalable data pipelines, intelligent ML systems, and cloud-native solutions. Currently finishing my Master's at Northeastern and actively seeking full-time opportunities in Data Engineering and ML/AI roles."
+    "A Data Engineer who ships ML systems: data pipelines on Google Cloud, production LLM agents, and MLOps. I'm an AI Data Engineer at L.L. Bean and earned my MS in Data Science from Northeastern in April 2026. Open to full-time Data Engineering and ML Engineering roles."
   ),
   resumeLink:
     "https://drive.google.com/file/d/YOUR_RESUME_LINK/view?usp=sharing",
@@ -30,7 +30,7 @@ const greeting = {
 const socialMediaLinks = {
   github: "https://github.com/YashKhare20",
   linkedin: "https://www.linkedin.com/in/yash-khare20",
-  gmail: "khare.y@northeastern.edu",
+  gmail: "yashkharess20@gmail.com",
   display: true,
 };
 
@@ -124,7 +124,7 @@ const educationInfo = {
       schoolName: "Northeastern University",
       logo: require("./assets/images/neuLogo.png"),
       subHeader: "Master of Science in Data Science",
-      duration: "January 2024 - Present",
+      duration: "January 2024 - April 2026",
       desc: "Khoury College of Computer Sciences | GPA: 4.0/4.0",
       descBullets: [
         "Coursework: Supervised/Unsupervised Machine Learning, NLP, Algorithms",
@@ -173,6 +173,19 @@ const techStack = {
 const workExperiences = {
   display: true,
   experience: [
+    {
+      role: "AI Data Engineer (Contractor)",
+      company: "L.L. Bean",
+      companylogo: require("./assets/images/llbeanLogo.png"),
+      date: "May 2026 – Present",
+      desc: "Building production LLM agents and data-modeling standards on Google Cloud",
+      descBullets: [
+        "Shipped a Gemini agent (ADK, Vertex AI) to production in 7 weeks as sole engineer, turning business questions into standards-compliant BigQuery data models via 12 tools and a 23-sub-domain knowledge base",
+        "Authored a data-modeling standards framework for a BigQuery medallion architecture across 8 domains, migrating the authoritative model from ERwin to Git/Dataform with compile-time column and type contracts",
+        "Built an LLM-as-judge evaluation suite that runs as a Cloud Run Job after every QA deploy; the first release passed 51/52 hard and 29/29 soft checks",
+        "Benchmarked 10 retrieval designs over 3,194 documents with an LLM judge; the chosen design scored 83% correct at 1.4 s p95 and $0.02 per question",
+      ],
+    },
     {
       role: "Data Architect Intern",
       company: "L.L. Bean",
@@ -283,7 +296,7 @@ const achievementSection = {
   subtitle: "Certifications, Publications, and Milestones",
   achievementsCards: [
     {
-      title: "Google Cloud Professional Data Engineer",
+      title: "Google Cloud Professional Data Engineer (2022–2024)",
       subtitle:
         "Certified expertise in designing and building data processing systems on GCP",
       image: require("./assets/images/gcpDataEngineer.png"),
@@ -296,7 +309,7 @@ const achievementSection = {
       ],
     },
     {
-      title: "Google Cloud Associate Cloud Engineer",
+      title: "Google Cloud Associate Cloud Engineer (2021–2024)",
       subtitle:
         "Certified in deploying applications, monitoring operations, and managing enterprise solutions on GCP",
       image: require("./assets/images/gcpCloudEngineer.png"),
@@ -366,8 +379,8 @@ const contactInfo = {
   title: emoji("Let's Connect ☎️"),
   subtitle:
     "Open to discussing data engineering, ML/AI full time roles, ML projects, or just a friendly chat about technology!",
-  number: "+1 (857) 506-4305",
-  email_address: "khare.y@northeastern.edu",
+  number: "",
+  email_address: "yashkharess20@gmail.com",
   contactAnimation: false,
 };
 
