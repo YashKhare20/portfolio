@@ -9,92 +9,134 @@
         "totalCount": 5,
         "edges": [
           {
-            "node": {
-              "name": "Avatar-Controller",
-              "description": null,
-              "forkCount": 2,
-              "stargazers": {
-                "totalCount": 1
-              },
-              "url": "https://github.com/YashKhare20/Avatar-Controller",
-              "id": "R_kgDOMY8jtw",
-              "diskUsage": 387254,
-              "primaryLanguage": {
-                "name": "C#",
-                "color": "#178600"
-              }
-            }
+            "node": null
           },
           {
-            "node": {
-              "name": "Dragonfly-Checklist-App",
-              "description": "Dragonfly listing app for reporting dragonfly ecological data",
-              "forkCount": 0,
-              "stargazers": {
-                "totalCount": 0
-              },
-              "url": "https://github.com/YashKhare20/Dragonfly-Checklist-App",
-              "id": "R_kgDOGOyr1w",
-              "diskUsage": 803,
-              "primaryLanguage": {
-                "name": "Java",
-                "color": "#b07219"
-              }
-            }
+            "node": null
           },
           {
-            "node": {
-              "name": "Fake-News-Prediction",
-              "description": "Fake News Prediction using LSTM Variants with proposed Web-Extension",
-              "forkCount": 0,
-              "stargazers": {
-                "totalCount": 0
-              },
-              "url": "https://github.com/YashKhare20/Fake-News-Prediction",
-              "id": "R_kgDOGPdSEA",
-              "diskUsage": 4418,
-              "primaryLanguage": {
-                "name": "Jupyter Notebook",
-                "color": "#DA5B0B"
-              }
-            }
+            "node": null
           },
           {
-            "node": {
-              "name": "ImageBase",
-              "description": null,
-              "forkCount": 0,
-              "stargazers": {
-                "totalCount": 0
-              },
-              "url": "https://github.com/YashKhare20/ImageBase",
-              "id": "R_kgDOLZDLsw",
-              "diskUsage": 69562,
-              "primaryLanguage": {
-                "name": "Jupyter Notebook",
-                "color": "#DA5B0B"
-              }
-            }
+            "node": null
           },
           {
-            "node": {
-              "name": "Classify.ai",
-              "description": "This a agentic workflow to automate the whole cycle of building and deploying a classification modals using LLMs",
-              "forkCount": 0,
-              "stargazers": {
-                "totalCount": 0
-              },
-              "url": "https://github.com/YashKhare20/Classify.ai",
-              "id": "R_kgDOQ0eKvw",
-              "diskUsage": 96703,
-              "primaryLanguage": {
-                "name": "HTML",
-                "color": "#e34c26"
-              }
-            }
+            "node": null
           }
         ]
       }
     }
-  }
+  },
+  "errors": [
+    {
+      "type": "FORBIDDEN",
+      "path": [
+        "user",
+        "pinnedItems",
+        "edges",
+        0,
+        "node",
+        "stargazers"
+      ],
+      "extensions": {
+        "saml_failure": false,
+        "ip_allow_list_failure": false
+      },
+      "locations": [
+        {
+          "line": 16,
+          "column": 19
+        }
+      ],
+      "message": "Resource not accessible by integration"
+    },
+    {
+      "type": "FORBIDDEN",
+      "path": [
+        "user",
+        "pinnedItems",
+        "edges",
+        1,
+        "node",
+        "stargazers"
+      ],
+      "extensions": {
+        "saml_failure": false,
+        "ip_allow_list_failure": false
+      },
+      "locations": [
+        {
+          "line": 16,
+          "column": 19
+        }
+      ],
+      "message": "Resource not accessible by integration"
+    },
+    {
+      "type": "FORBIDDEN",
+      "path": [
+        "user",
+        "pinnedItems",
+        "edges",
+        2,
+        "node",
+        "stargazers"
+      ],
+      "extensions": {
+        "saml_failure": false,
+        "ip_allow_list_failure": false
+      },
+      "locations": [
+        {
+          "line": 16,
+          "column": 19
+        }
+      ],
+      "message": "Resource not accessible by integration"
+    },
+    {
+      "type": "FORBIDDEN",
+      "path": [
+        "user",
+        "pinnedItems",
+        "edges",
+        3,
+        "node",
+        "stargazers"
+      ],
+      "extensions": {
+        "saml_failure": false,
+        "ip_allow_list_failure": false
+      },
+      "locations": [
+        {
+          "line": 16,
+          "column": 19
+        }
+      ],
+      "message": "Resource not accessible by integration"
+    },
+    {
+      "type": "FORBIDDEN",
+      "path": [
+        "user",
+        "pinnedItems",
+        "edges",
+        4,
+        "node",
+        "stargazers"
+      ],
+      "extensions": {
+        "saml_failure": false,
+        "ip_allow_list_failure": false
+      },
+      "locations": [
+        {
+          "line": 16,
+          "column": 19
+        }
+      ],
+      "message": "Resource not accessible by integration"
+    }
+  ]
 }
